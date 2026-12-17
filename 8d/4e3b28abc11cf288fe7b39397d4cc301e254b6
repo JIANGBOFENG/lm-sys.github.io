@@ -1,0 +1,35 @@
+blog/2026-12-14-deepseek-v41-flash-h200-1p1d.md
+  s_d8a99bae5dcbb2::t_3baebffcd6bdbb 400-401,426-428,432,436,441,443-452,457,518,528,540,556-564,571,643,645,647-653
+  s_d8a99bae5dcbb2::t_a2d1d63edf744b 548-549
+  s_d8a99bae5dcbb2::t_a5f2778a338a35 12-13,18,20-21,23-24,127,137,162,185-186,196,203,246-247,252,299,312-314,316
+  s_d8a99bae5dcbb2::t_b40d48cb2c3b27 163,555
+  s_d8a99bae5dcbb2::t_ffd2823b3fb28d 164
+  s_d8a99bae5dcbb2::t_295aa83c7cf926 184
+  s_d8a99bae5dcbb2::t_f2b9ce7b2757cc 541
+  s_d8a99bae5dcbb2::t_9a3e93b968e196 550
+  s_d8a99bae5dcbb2::t_6669a9c58f9fd5 654
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8d4e3b28abc11cf288fe7b39397d4cc301e254b6",
+  "prompts": {},
+  "sessions": {
+    "s_d8a99bae5dcbb2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f1f-eec1-7bf2-8abc-43b01f8a0628",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "砚峰 <jiangbofeng.jbf@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3baebffcd6bdbb": 2,
+    "t_3c63bb9259993b": 4,
+    "t_a2d1d63edf744b": 2,
+    "t_a5f2778a338a35": 2,
+    "t_b40d48cb2c3b27": 2,
+    "t_d9931b74e4b619": 2
+  }
+}
