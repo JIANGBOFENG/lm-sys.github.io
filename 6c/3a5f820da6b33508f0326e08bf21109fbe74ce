@@ -1,0 +1,22 @@
+blog/2026-12-14-deepseek-v41-flash-h200-1p1d.md
+  s_d8a99bae5dcbb2::t_a334c7eed02a3d 432,836,838
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6c3a5f820da6b33508f0326e08bf21109fbe74ce",
+  "prompts": {},
+  "sessions": {
+    "s_d8a99bae5dcbb2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f1f-eec1-7bf2-8abc-43b01f8a0628",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "砚峰 <jiangbofeng.jbf@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a334c7eed02a3d": 6
+  }
+}
