@@ -1,0 +1,37 @@
+blog/2026-12-14-deepseek-v41-flash-h200-1p1d.md
+  s_d8a99bae5dcbb2::t_f45b1dd1adb15b 57
+  s_d8a99bae5dcbb2::t_6a32420eda8b5e 256
+  s_d8a99bae5dcbb2::t_d093df53305675 685
+  s_d8a99bae5dcbb2::t_0db35c3fa7f1f8 12,53,137,178,530,644,646-651,687
+  s_d8a99bae5dcbb2::t_4f5e92e9ed12fa 35,184,186-188,192,200-202,208-209,211-213,254,262-264,319-321,327-330,332
+  s_d8a99bae5dcbb2::t_f4cbdbcbc96f75 496,498,500-511,516,663,667-668
+  s_d8a99bae5dcbb2::t_e404768350475a 255
+  s_d8a99bae5dcbb2::t_387828e0f25a46 686
+public/images/blog/deepseek-v41-flash-h200-1p1d/topology.svg
+  s_d8a99bae5dcbb2::t_ae8e12fa82d957 25-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b06ab1ff37c0f76bef64ad99c875c36ae81ed9e8",
+  "prompts": {},
+  "sessions": {
+    "s_d8a99bae5dcbb2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f1f-eec1-7bf2-8abc-43b01f8a0628",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "砚峰 <jiangbofeng.jbf@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0db35c3fa7f1f8": 12,
+    "t_4f5e92e9ed12fa": 10,
+    "t_6a32420eda8b5e": 10,
+    "t_ae8e12fa82d957": 10,
+    "t_d093df53305675": 12,
+    "t_f45b1dd1adb15b": 12,
+    "t_f4cbdbcbc96f75": 10
+  }
+}
